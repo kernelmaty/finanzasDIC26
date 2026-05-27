@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 24% 98%;
+  --foreground: 222 47% 11%;
+  --muted: 215 20% 92%;
+  --border: 214 22% 88%;
+  --primary: 164 82% 34%;
+  --primary-foreground: 0 0% 100%;
+  --success: 152 69% 31%;
+  --danger: 350 76% 49%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgb(20 184 166 / 0.14), transparent 34rem),
+    linear-gradient(135deg, hsl(var(--background)), #ffffff 45%, #edf7f6);
+  color: hsl(var(--foreground));
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
